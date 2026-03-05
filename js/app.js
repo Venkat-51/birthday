@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 const correctPass="2005";
+=======
+const correctPass="cake2026";
+>>>>>>> e621b15280a99ea527c62f3b4c074a90daef80a4
 
 function unlock(){
  const input=document.getElementById("pass").value;
@@ -48,6 +52,7 @@ function startProgress(){
    setTimeout(()=>location="video.html",800);
   }
  },60);
+<<<<<<< HEAD
 }
 
 const c=document.getElementById("matrix");
@@ -76,3 +81,6 @@ function draw(){
  }
 }
 setInterval(draw,33);
+=======
+}
+>>>>>>> e621b15280a99ea527c62f3b4c074a90daef80a4
