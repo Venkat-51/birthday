@@ -25,7 +25,6 @@ input,button{
  min-height:120px;
 }
 
-<<<<<<< HEAD
 #matrix{
  position:fixed;
  top:0;
@@ -35,8 +34,6 @@ input,button{
  z-index:-1;
 }
 
-=======
->>>>>>> e621b15280a99ea527c62f3b4c074a90daef80a4
 .progressBox{
  width:100%;
  height:20px;
@@ -49,7 +46,6 @@ input,button{
  height:100%;
  width:0%;
  background:#00ff9d;
-<<<<<<< HEAD
 }
 
 .portal-box{
@@ -101,6 +97,3 @@ button:hover{
     background:#00ff9d;
     color:black;
 }
-=======
-}
->>>>>>> e621b15280a99ea527c62f3b4c074a90daef80a4
