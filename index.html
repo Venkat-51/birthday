@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Secure Access</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="portal-container">
+
+    <h2>🔐 Private Access Portal</h2>
+
+    <input type="password" id="pass" placeholder="Enter Secret">
+
+    <button onclick="unlock()">Unlock</button>
+
+    <div id="terminal"></div>
+
+    <div class="progressBox">
+        <div id="bar"></div>
+    </div>
+
+</div>
+</div>
+<script>
+setInterval(()=>{
+ confetti({
+  particleCount:50,
+  spread:70,
+  origin:{ y:0 }
+ });
+},2000);
+</script>
+<canvas id="matrix"></canvas>
+<script src="js/app.js"></script>
+</body>
+</html>
